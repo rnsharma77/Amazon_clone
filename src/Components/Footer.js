@@ -76,10 +76,10 @@ function Footer() {
             <p>&copy; 2023 | Developed by </p>
             <a
               className="dev-link"
-              href="https://github.com/rnsharma77"
+              href="https://github.com/shubho0908"
               target="_blank"
             >
-              Rn Sharma
+              Shubhojeet Bera
             </a>
           </div>
         </div>
